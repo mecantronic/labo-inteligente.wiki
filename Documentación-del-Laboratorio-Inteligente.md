@@ -1,1 +1,1 @@
-Welcome to the labo_inteligente wiki!
+Información adicional, aquí.
